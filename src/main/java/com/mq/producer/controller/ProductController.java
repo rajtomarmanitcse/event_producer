@@ -4,16 +4,16 @@ package com.mq.producer.controller;
 import com.mq.producer.dto.ProductRequest;
 import com.mq.producer.dto.ProductResponse;
 import com.mq.producer.service.ProductService;
-import org.springframework.beans.factory.annotation.Autowired;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/producer/api/v1")
+@RequiredArgsConstructor
 public class ProductController {
 
-    @Autowired
-    private ProductService service;
+    private final ProductService service;
 
     @PostMapping("/generate")
     public ResponseEntity<?> generate(@RequestBody ProductRequest req) {

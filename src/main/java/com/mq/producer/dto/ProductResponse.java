@@ -6,7 +6,5 @@ import lombok.Data;
 @Data
 @AllArgsConstructor
 public class ProductResponse {
-    private Integer successProducts;
-    private Integer errorProducts;
-    private Integer totalProducts;
+    private Integer totalErrors;
 }
